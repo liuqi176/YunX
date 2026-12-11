@@ -24,7 +24,7 @@
       其余页面的硬编码中文仍待后续批次迁移。
 -->
 <resources>
-    <string name="app_name">云析</string>
+    <string name="app_name">哈基蜂下载器</string>
     <!-- 系统「选中文本 → 更多」菜单里显示的条目名（见 AndroidManifest 的 ProcessTextLink）：
          比光秃秃一个「云析」更清楚要干什么 -->
     <string name="process_text_action">用云析解析</string>
